@@ -1,0 +1,5 @@
+央视频道,#genre#
+CCTV-1,http://live.example/cctv1.m3u8
+CCTV-2,http://live.example/cctv2.m3u8
+地方频道,#genre#
+湖南卫视,http://live.example/hunan.m3u8#http://live.example/hunan2.m3u8

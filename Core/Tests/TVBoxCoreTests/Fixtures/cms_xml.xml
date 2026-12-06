@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="5.1">
+<class><ty id="1">电影</ty><ty id="2">电视剧</ty></class>
+<list page="1" pagecount="3" pagesize="20" recordcount="50">
+<video>
+  <id>100</id><name>测试影片</name><pic>https://img.example/1.jpg</pic>
+  <note>HD</note><year>2024</year><area>大陆</area><type>动作</type>
+  <actor>张三</actor><director>李四</director>
+  <des><![CDATA[这是一段简介<br>第二行]]></des>
+  <dl><dd flag="line1"><![CDATA[第1集$https://v.example/a/1.m3u8#第2集$https://v.example/a/2.m3u8]]></dd></dl>
+</video>
+</list>
+</rss>

@@ -1,0 +1,57 @@
+name: TVBox
+
+options:
+  bundleIdPrefix: com.local
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  xcodeVersion: "15.4"
+
+packages:
+  TVBoxKit:
+    path: Core
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  TVBox:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: App
+        excludes:
+          - "Info.plist"
+    dependencies:
+      - package: TVBoxKit
+        product: TVBoxCore
+      - package: TVBoxKit
+        product: TVBoxUI
+    settings:
+      base:
+        PRODUCT_NAME: TVBox
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.tvbox
+        INFOPLIST_FILE: App/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE: YES
+        CODE_SIGN_STYLE: Automatic
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 1.0.0
+        SWIFT_EMIT_LOC_STRINGS: NO
+
+schemes:
+  TVBox:
+    build:
+      targets:
+        TVBox: all
+    run:
+      config: Debug
+    archive:
+      config: Release
